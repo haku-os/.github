@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haku-os/.github/master/assets/haku-logo.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haku-os/.github/master/assets/haku-logo-light.png">
-    <img src="https://raw.githubusercontent.com/haku-os/.github/master/assets/haku-logo-light.png" width="200" alt="ハク | haku"/>
+    <img src="https://raw.githubusercontent.com/haku-os/.github/master/assets/haku-logo-light.png" width="160" alt="ハク | haku"/>
   </picture><br/>
   <img src="https://raw.githubusercontent.com/haku-os/.github/master/assets/transparent.png" height="30" width="0px"/>
   ハク | haku
